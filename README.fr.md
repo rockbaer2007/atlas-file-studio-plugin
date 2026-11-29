@@ -41,3 +41,7 @@ La bibliothèque recherche par défaut dans tous les jeux HA disponibles : MDI, 
 ## Pied de l’arborescence à partir de 0.1.54
 
 L’indication des chemins autorisés reste en bas, à l’intérieur de la colonne d’arborescence. En-tête, favoris et état conservent leur place ; seul l’arbre défile dans l’espace restant. Les longs chemins passent à la ligne. Réglages, état de l’arbre et fichiers restent inchangés. Le maintien du message dans son cadre a été vérifié sur `.193`.
+
+## Retour utilisateur en production du 29 novembre 2026
+
+Après installation de la mise à jour, l’utilisateur signale un essai pratique jusqu’ici réussi sur son système de production : tout semble fonctionner correctement. Ce retour complète les vérifications fonctionnelles documentées sur `.193`.

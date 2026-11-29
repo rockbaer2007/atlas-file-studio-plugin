@@ -69,3 +69,7 @@ Icon Library defaults to “All available HA icon sets” and searches bundled M
 ## File-tree footer from 0.1.54
 
 The access-scope notice stays inside the file-tree column at the bottom. Header, favorites and status keep their space; only the tree scrolls in the remaining area. Long scope paths wrap. Settings, tree state and files are unchanged. The notice was verified to remain inside its panel on `.193`.
+
+## User report from production use, 29 November 2026
+
+After installing the update, the user reports a successful practical test on their production system so far: everything appears to be working correctly. This report supplements the documented functional checks on `.193`.

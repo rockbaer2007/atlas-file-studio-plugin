@@ -41,3 +41,7 @@ Die Icon-Bibliothek startet mit „Alle verfügbaren HA-Iconsets“ und sucht ü
 ## Dateibaum-Fußbereich ab 0.1.54
 
 Der Freigabehinweis bleibt innerhalb der Dateibaum-Spalte am unteren Rand. Kopf, Favoriten und Status behalten ihren Platz; nur der Baum scrollt im verbleibenden Bereich. Lange Freigabepfade brechen um. Einstellungen, Baumzustand und Dateien werden nicht verändert. Auf `.193` wurde geprüft, dass der Hinweis innerhalb des Rahmens bleibt.
+
+## Nutzerrückmeldung zum Produktivbetrieb vom 29.11.2026
+
+Der Nutzer meldet nach Installation des Updates einen bisher erfolgreichen Praxistest auf seinem Produktivsystem: Soweit erkennbar ist alles in Ordnung. Diese Rückmeldung ergänzt die dokumentierten Funktionsprüfungen auf `.193`.
