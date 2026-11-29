@@ -31,3 +31,15 @@ DE: Volle Arbeitsbreite, gemeinsame Kopfzeile mit Designwahl und Plugin Hub sowi
 EN: Full-width workspace, shared header with theme selection, Plugin Hub and DE/EN/FR on the right. Existing settings are preserved.
 
 FR : Espace de travail pleine largeur, en-tête commun avec choix du thème, Plugin Hub et DE/EN/FR à droite. Les réglages existants sont conservés.
+
+## Dateibaum-Fußbereich ab 0.1.54
+
+Der Freigabehinweis bleibt innerhalb der Dateibaum-Spalte am unteren Rand. Kopf, Favoriten und Status behalten ihren Platz; nur der Baum scrollt im verbleibenden Bereich. Lange Freigabepfade brechen um. Einstellungen, Baumzustand und Dateien werden nicht verändert. Auf `.193` wurde geprüft, dass der Hinweis innerhalb des Rahmens bleibt.
+
+## File-tree footer from 0.1.54
+
+The access-scope notice stays inside the file-tree column at the bottom. Header, favorites and status keep their space; only the tree scrolls in the remaining area. Long scope paths wrap. Settings, tree state and files are unchanged. The notice was verified to remain inside its panel on `.193`.
+
+## Pied de l’arborescence à partir de 0.1.54
+
+L’indication des chemins autorisés reste en bas, à l’intérieur de la colonne d’arborescence. En-tête, favoris et état conservent leur place ; seul l’arbre défile dans l’espace restant. Les longs chemins passent à la ligne. Réglages, état de l’arbre et fichiers restent inchangés. Le maintien du message dans son cadre a été vérifié sur `.193`.
