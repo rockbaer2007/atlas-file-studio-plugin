@@ -59,3 +59,9 @@ outdated committed catalog cannot be silently repaired during validation.
 ## Access indicator
 
 File Studio shows active filesystem permissions in a compact, regular-weight notice. Each approved path has a distinct color, making paths such as `/config/www`, `/addons` and `/parent-of-config` easier to scan. See [the German README](README.de.md) or [the French README](README.fr.md).
+
+## Shared plugin layout
+
+Terminal 0.1.11, File Studio 0.1.53, Icon Library 0.1.10 and Icon Studio 0.1.18 share a compact full-width shell: Auto/Light/Dark theme controls, Plugin Hub and DE/EN/FR on the right. Existing settings are preserved. File Studio can hide its tree and file list independently; an explicitly saved width limit remains respected.
+
+Icon Library defaults to “All available HA icon sets” and searches bundled MDI, saved collections, supported static files in approved `/config/www/` paths and reachable HA adapters offering an icon list. Icon set, search and source fields sit side by side on larger screens. Sets without a list or inaccessible from this window cannot be discovered automatically. Clicking copies the complete icon code. Local HTTP pages use a copy fallback; if the browser blocks both methods, the selected code is offered for manual copying.

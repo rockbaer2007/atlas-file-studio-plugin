@@ -31,3 +31,9 @@ Vor Updates weiterhin Einstellungen, Dateien, Projekte und Plugin-Daten sichern.
 File Studio zeigt aktive Dateifreigaben in einem kompakten Hinweisfeld mit normaler, etwas kleinerer Schrift. Jeder freigegebene Pfad ist farblich gekennzeichnet. So lassen sich beispielsweise `/config/www`, `/addons` und `/parent-of-config` schneller unterscheiden.
 
 Weitere Informationen und Installation: [englische README](README.md).
+
+## Gemeinsamer Plugin-Aufbau
+
+Terminal 0.1.11, File Studio 0.1.53, Icon-Bibliothek 0.1.10 und Icon Studio 0.1.18 verwenden denselben kompakten Seitenrahmen: volle Arbeitsbreite, Designwahl Auto/Hell/Dunkel, Plugin Hub und DE/EN/FR rechts. Vorhandene Einstellungen bleiben erhalten. File Studio erlaubt das getrennte Ausblenden von Dateibaum und Dateiliste; eine ausdrücklich gespeicherte Breitenbegrenzung bleibt gültig.
+
+Die Icon-Bibliothek startet mit „Alle verfügbaren HA-Iconsets“ und sucht über MDI, gespeicherte Sammlungen, unterstützte statische Dateien im freigegebenen `/config/www/` sowie erreichbare HA-Adapter mit Namensliste. Iconset, Suche und Quelle stehen auf großen Bildschirmen nebeneinander. Nicht auflistbare oder aus diesem Fenster nicht erreichbare Sets können weiterhin nicht automatisch durchsucht werden. Ein Klick kopiert den vollständigen Icon-Code. Für lokale HTTP-Seiten gibt es einen Kopier-Fallback; blockiert der Browser auch diesen, erscheint der markierte Code zum manuellen Kopieren.

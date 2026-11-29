@@ -20,6 +20,8 @@ function fixture(t) {
   writeFileSync(manifestPath, JSON.stringify(manifest));
   writeFileSync(join(pluginRoot, "image.png"), Buffer.from([0, 255, 128, 13, 10]));
   writeFileSync(join(pluginRoot, "index.html"), "<h1>unchanged UI</h1>\r\n");
+  writeFileSync(join(pluginRoot, "plugin-chrome.css"), ".atlas-shell {width:100%}\n");
+  writeFileSync(join(pluginRoot, "plugin-chrome.js"), "// shared chrome\n");
   writeFileSync(packagePath, JSON.stringify({ kind: "atlas.plugin.package", plugin: { ...manifest, version: "0.1.51" },
     files: ["atlas-plugin.json", "index.html", "image.png"].map(path => ({ path, content: "old" })) }));
   writeFileSync(repositoryPath, JSON.stringify({ kind: "atlas.plugin.repository", version: "30", plugins: [

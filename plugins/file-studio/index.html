@@ -5,16 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>ATLAS File Studio</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="plugin-chrome.css">
+    <script src="plugin-chrome.js" defer></script>
   </head>
   <body>
-    <main class="studio-shell">
-      <header class="studio-header">
+    <main class="studio-shell atlas-shell">
+      <header class="studio-header atlas-header">
         <div>
-          <p class="eyebrow">ATLAS Plugin 2</p>
+          <p class="eyebrow">ATLAS Plugin</p>
           <h1>ATLAS File Studio</h1>
           <p>Dateibaum, Editor, YAML-Prüfung und Transfer für freigegebene Home-Assistant-Pfade.</p>
         </div>
-        <div class="header-actions">
+        <div class="header-actions atlas-header-actions">
           <div class="segmented-control theme-toggle" aria-label="Theme">
             <button type="button" data-theme-mode="auto">Auto</button>
             <button type="button" data-theme-mode="light">Light</button>
@@ -26,6 +28,8 @@
           <button id="width-limit-toggle" class="button toggle-button" type="button" aria-pressed="true">
             Max. Breite begrenzen
           </button>
+          <button type="button" data-atlas-pane="tree" aria-pressed="true">Dateibaum</button>
+          <button type="button" data-atlas-pane="folder" aria-pressed="true">Dateiliste</button>
           <div class="plugin-hub-language">
             <a class="button plugin-hub-link" href="hub" data-open-hub>Plugin Hub</a>
             <div class="segmented-control language-toggle" role="group" aria-label="Sprache">
@@ -1505,7 +1509,7 @@
 
       function readWidthLimitPreference() {
         try {
-          return localStorage.getItem(fileStudioWidthLimitStorageKey) !== "off";
+          return localStorage.getItem(fileStudioWidthLimitStorageKey) === "on";
         } catch {
           return true;
         }

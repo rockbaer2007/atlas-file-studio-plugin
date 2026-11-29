@@ -40,6 +40,9 @@ if (catalogChanged) {
 }
 
 const textExtensions = new Set([".css", ".html", ".js", ".json", ".md", ".svg", ".txt"]);
+for (const path of ["plugin-chrome.css", "plugin-chrome.js"]) {
+  if (!pluginPackage.files.some(entry => entry.path === path)) pluginPackage.files.push({path, content: ""});
+}
 const packagedPaths = new Set(pluginPackage.files.map(entry => entry.path));
 const iconsDirectory = join(pluginDirectory, "icons");
 
